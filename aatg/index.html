@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felix Hufnagel – Chief of Staff</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+@font-face{font-family:Archivo;font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(../assets/fonts/archivo-latin-wdth-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Archivo;font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(../assets/fonts/archivo-latin-ext-wdth-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Inter;font-style:normal;font-display:swap;font-weight:100 900;src:url(../assets/fonts/inter-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Inter;font-style:normal;font-display:swap;font-weight:100 900;src:url(../assets/fonts/inter-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+/* VOICE  persönliche Bewerbung, warm und klar, ein Gründer liest sie auf dem Handy
+   IDEA   eine Expeditionsroute um den Globus: Animals Around The Globe, und Felix' Weg als Route mit Stationen
+   PICTURE animierter Globus, auf dem sich die Route Winsen–Hamburg–Lissabon–Pfäffikon–Düsseldorf zeichnet, Porträt darin verankert
+   COLOUR Waldgrün als Fläche, Blattgrün als Stütze, Sonnengelb als Akzent, sonst Weiß
+   TYPE   Archivo 800 + Inter
+   LAYOUT grüner Kopf: Text links, Globus rechts; Handy: Text, Globus, Buttons; darunter Bänder im Wechsel */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1611);--ink:light-dark(#10201a,#e8f1ec);--mute:light-dark(#4b5d55,#a9bdb3);--forest:#0f3d2e;--forest2:#0a2c21;--leaf:light-dark(#dcefe2,#16332a);--sun:#ffb627;--line:light-dark(#d5e2da,#23423a);--card:light-dark(#f4f9f5,#102019)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.2vw,46px);font-weight:800}
+h3{font-size:20px;font-weight:700;line-height:1.2}
+p{margin:0 0 1em}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--sun);transform-origin:0 50%;transform:scaleX(0);z-index:60}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--forest2) 92%,transparent);backdrop-filter:blur(8px);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:Archivo,sans-serif;font-size:17px;margin-right:auto}
+nav a{text-decoration:none;font-size:15px;opacity:.85}
+nav a:hover{opacity:1}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;background:var(--sun);color:#1a1405;font-weight:600;text-decoration:none;border:0;font-size:16px;transition:transform .25s ease,box-shadow .25s ease;will-change:transform}
+.btn:hover{box-shadow:0 8px 22px rgba(255,182,39,.35)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+nav .btn{min-height:40px;padding:0 16px;font-size:15px;opacity:1}
+.hero{background:radial-gradient(120% 90% at 85% 40%,#17573f 0%,var(--forest) 45%,var(--forest2) 100%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,68px);font-weight:800;margin:14px 0 22px}
+.hero .tag{font-size:16px;color:#cfe8d8}
+.hero .note{font-size:18px;color:#e3efe8;max-width:54ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.w{display:inline-block;opacity:0;transform:translateY(.5em);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.pic{position:absolute;right:2%;bottom:2%;width:38%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:5px solid var(--sun);box-shadow:0 18px 40px rgba(0,0,0,.35);background:#0f3d2e}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.seats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.table{position:relative;aspect-ratio:500/430;max-width:520px;width:100%;justify-self:center}
+.table svg{width:100%;height:100%}
+.seat3{transform:translate(0,90px);opacity:0;transition:transform 1.1s cubic-bezier(.2,.8,.2,1),opacity .8s}
+.in .seat3{transform:none;opacity:1}
+.plate{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
+.plate div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.plate b{display:block;font-family:Archivo,sans-serif;font-size:17px;margin-bottom:4px}
+.plate span{color:var(--mute);font-size:15px}
+.stats{background:var(--leaf)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stat strong{display:block;font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(30px,3.3vw,48px);line-height:1;color:light-dark(var(--forest),#9fe0b8);white-space:nowrap}
+.stat>span{display:block;margin-top:10px;font-size:15px;color:var(--mute);max-width:24ch}
+.fit{display:grid;gap:0;margin-top:34px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:56px minmax(0,.9fr) minmax(0,1.6fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
+.ico{width:52px;height:52px;border-radius:14px;background:var(--leaf);display:grid;place-items:center;color:light-dark(var(--forest),#9fe0b8);transition:transform .4s}
+.row:hover .ico{transform:rotate(-8deg) scale(1.06)}
+.ico svg{width:28px;height:28px}
+.row p.req{color:var(--mute);font-size:15px;margin:8px 0 0}
+.row ul{margin:0;padding-left:1.1em}
+.row li{margin-bottom:8px}
+.row li::marker{color:var(--sun)}
+.why{background:var(--forest);color:#eaf3ee}
+.why .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.why h2{color:#fff}
+.why .cards{display:grid;gap:14px}
+.why .cards div{border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:18px 20px;background:rgba(255,255,255,.04)}
+.why .cards b{color:var(--sun);font-family:Archivo,sans-serif;font-size:17px;display:block;margin-bottom:4px}
+.why .cards p{margin:0;color:#d6e6dd;font-size:15.5px}
+.gl{position:relative;aspect-ratio:1;width:100%;max-width:600px;justify-self:center;cursor:grab;touch-action:pan-y;user-select:none}
+.gl:active{cursor:grabbing}
+.gl svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.gl .land{fill:#2c6a51;stroke:#0d3528;stroke-width:.6}
+.gl .land.v{fill:#ffb627;cursor:pointer}
+.gl .land.v:hover{fill:#ffd27a}
+.gl .land.sel{fill:#fff3d6;stroke:#ffb627;stroke-width:1.6}
+.gl .grat{fill:none;stroke:#bfe6cf;stroke-opacity:.16}
+.gl .mk{fill:#ffb627;stroke:#0d3528;stroke-width:2;cursor:pointer}
+.gl .ring{fill:none;stroke:#ffb627;stroke-width:2.5;animation:ring 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ring{from{transform:scale(.4);opacity:1}to{transform:scale(2.2);opacity:0}}
+.gl .msg{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);text-align:center;padding:20px}
+.hint{text-align:center;font-size:14px;color:var(--mute);margin-top:10px}
+.tally{display:flex;flex-wrap:wrap;gap:10px 28px;margin:20px 0 22px}
+.tally b{display:block;font-family:Archivo,sans-serif;font-size:clamp(30px,3.6vw,42px);font-weight:800;line-height:1;color:light-dark(var(--forest),#9fe0b8)}
+.tally span{font-size:14.5px;color:var(--mute)}
+.place{background:var(--forest);color:#fff;border-radius:16px;padding:18px 22px;margin-bottom:22px;min-height:104px}
+.place b{display:block;font-family:Archivo,sans-serif;font-size:24px;line-height:1.15}
+.place span{color:#cfe8d8;font-size:15px}
+.place em{display:inline-block;margin-top:8px;font-style:normal;background:var(--sun);color:#1a1405;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:600}
+.reg{margin-bottom:14px}
+.reg h3{font-size:15px;font-family:Inter,sans-serif;font-weight:600;color:var(--mute);letter-spacing:0;margin-bottom:8px}
+.reg div{display:flex;flex-wrap:wrap;gap:8px}
+.cc{font:500 14.5px Inter,sans-serif;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:background .2s,transform .2s}
+.cc:hover{transform:translateY(-2px);border-color:var(--sun)}
+.cc[aria-pressed=true]{background:var(--sun);color:#1a1405;border-color:var(--sun)}
+.cc:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.cc.home{font-weight:700}
+.trow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);margin-top:clamp(36px,5vw,64px);padding-top:clamp(28px,4vw,48px);border-top:1px solid rgba(255,255,255,.16)}
+.trow h2{color:#fff;font-size:clamp(26px,3vw,34px)}
+.trow .sub{color:#cfe8d8;margin-top:12px}
+.hero .tally b{color:var(--sun)}
+.hero .tally span{color:#cfe8d8}
+.hero .place{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18)}
+.hero .reg h3{color:#a9c9b8}
+.hero .cc{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.22)}
+.hero .cc[aria-pressed=true]{background:var(--sun);color:#1a1405;border-color:var(--sun)}
+.hero .hint{color:#a9c9b8}
+.glw{width:100%;max-width:560px;justify-self:center}
+.gl .pic{width:30%;right:0;bottom:4%;pointer-events:none;z-index:2}
+.b5,.why .wrap.b5{display:block;margin-top:clamp(40px,5vw,64px)}
+.b5h{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:16px}
+.b5h h3{color:#fff;font-size:clamp(22px,2.6vw,28px)}
+.b5n{display:flex;gap:8px}
+.b5n button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.b5n button:hover{background:rgba(255,255,255,.1)}
+.b5n button:focus-visible,.strip:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.strip figure{flex:0 0 clamp(240px,30vw,340px);margin:0;scroll-snap-align:start;border-radius:16px;overflow:hidden;background:#0a2c21;position:relative}
+.strip img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.strip figure:hover img{transform:scale(1.05)}
+.strip figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(5,20,14,.85));color:#d6e6dd;font-size:14px}
+.strip figcaption b{display:block;color:#fff;font-family:Archivo,sans-serif;font-size:19px}
+.b5note{color:#d6e6dd;font-size:15px;margin:14px 0 0}
+.credit{font-size:13px;color:#a9c9b8;margin:12px 0 0}
+.credit a{color:inherit}
+.credit.dark{color:var(--mute);margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.facts strong{display:block;font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(26px,2.8vw,34px);line-height:1.05;color:light-dark(var(--forest),#9fe0b8);margin-bottom:8px}
+.facts span{font-size:15px;color:var(--mute)}
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ideas div{border-top:4px solid var(--sun);background:var(--card);border-radius:0 0 16px 16px;padding:20px 22px}
+.ideas b{display:block;font-family:Archivo,sans-serif;font-size:19px;line-height:1.2;margin-bottom:8px}
+.ideas p{margin:0;font-size:15.5px}
+@media(max-width:900px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.ideas{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}.strip figure{flex-basis:78vw}}
+.prof{background:var(--leaf)}
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 20px;margin-top:64px}
+.sline{position:absolute;left:28px;right:28px;top:-2px;height:4px;border-radius:4px;background:color-mix(in srgb,var(--forest) 18%,transparent);overflow:hidden}
+.sline i{display:block;height:100%;background:linear-gradient(90deg,var(--forest),#2f9a6a,var(--sun));transform:scaleX(0);transform-origin:0 50%;transition:transform 2s cubic-bezier(.4,.1,.2,1)}
+.in .sline i{transform:scaleX(1)}
+.st{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:0 22px 22px;margin-top:0}
+.sn{width:56px;height:56px;border-radius:50%;background:var(--forest);color:#fff;display:grid;place-items:center;font:800 24px Archivo,sans-serif;margin:-28px 0 14px;border:4px solid var(--leaf);position:relative;z-index:1}
+.st:nth-of-type(3) .sn{background:var(--sun);color:#1a1405}
+.st em{font-style:normal;font-size:14px;color:light-dark(#8a5a00,var(--sun));font-weight:600}
+.st h3{font-size:22px;margin:6px 0 4px}
+.st .deg{font-size:14.5px;color:var(--mute);margin-bottom:12px}
+.st p{font-size:15.5px}
+.st{display:flex;flex-direction:column}.st .you{margin-top:auto}
+@media(max-width:600px){.stat strong{font-size:min(30px,6.4vw)}}
+.you{background:var(--card);border-left:4px solid var(--sun);border-radius:0 10px 10px 0;padding:10px 14px;font-size:15px}
+.sum{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:28px;font-size:16px}
+.sum span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600}
+.sum i{font-style:normal;font:800 22px Archivo,sans-serif;color:light-dark(var(--forest),#9fe0b8)}
+.sum strong{background:var(--forest);color:#fff;border-radius:999px;padding:10px 20px;font-weight:600}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.sline{left:48px;right:auto;top:0;bottom:0;width:4px;height:auto}.sline i{transform:scaleY(0);transform-origin:50% 0}.in .sline i{transform:scaleY(1)}.st{margin-left:0}}
+@media(max-width:600px){.sum strong{border-radius:14px}}
+.obs{display:grid;gap:0;border-top:1px solid var(--line)}
+.obs div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.obs b{font-family:Archivo,sans-serif;font-size:19px;line-height:1.25}
+.obs p{margin:0;font-size:15.5px}
+@media(max-width:700px){.obs div{grid-template-columns:minmax(0,1fr);gap:6px}}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px;position:relative}
+.track{grid-column:1/-1;height:6px;border-radius:6px;background:var(--line);overflow:hidden;margin-bottom:8px}
+.track i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--forest),#2f9a6a,var(--sun));transform:scaleX(0);transform-origin:0 50%;transition:transform 2.2s cubic-bezier(.4,.1,.2,1)}
+.in .track i{transform:scaleX(1)}
+.ph{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.ph em{font-style:normal;font-weight:600;color:light-dark(#8a5a00,var(--sun));font-size:15px}
+.ph h3{margin:6px 0 12px}
+.ph ul{margin:0;padding-left:1.1em;font-size:15.5px}
+.ph li{margin-bottom:6px}
+.cv{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:36px}
+.tl{position:relative;padding-left:34px}
+.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl .grow{position:absolute;left:9px;top:6px;width:2px;height:0;background:var(--sun);transition:height .2s linear}
+.job{position:relative;padding-bottom:26px}
+.job::before{content:"";position:absolute;left:-31px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--forest)}
+:root[data-theme=dark] .job::before{border-color:#9fe0b8}
+.job .when{font-size:14px;color:var(--mute);white-space:nowrap}
+.job h3{font-size:18px;margin:2px 0 4px}
+.job .org{font-size:15px;color:var(--mute);margin-bottom:6px}
+.job p{font-size:15.5px;margin:0}
+.side h3{margin:0 0 12px}
+.side .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:18px}
+.edu{margin-bottom:14px}
+.edu b{display:block}
+.edu span{font-size:14.5px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--leaf);border-radius:999px;padding:6px 12px;font-size:14px}
+.end{background:radial-gradient(100% 120% at 10% 0%,#17573f 0%,var(--forest) 50%,var(--forest2) 100%);color:#fff;text-align:left}
+.end .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:end}
+.end h2{color:#fff;font-size:clamp(34px,5vw,58px)}
+.end p{color:#d6e6dd;font-size:18px;max-width:52ch;margin-top:16px}
+.contact{display:grid;gap:10px;font-size:16px}
+.contact a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.contact div span{display:block;color:#a9c9b8;font-size:14px}
+footer{background:var(--forest2);color:#a9c9b8;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+@media(max-width:900px){.trow,.hero .wrap,.seats,.why .wrap,.cv,.end .wrap{grid-template-columns:minmax(0,1fr)}.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.glw{max-width:440px}nav .links{display:none}}
+@media(max-width:600px){.row{grid-template-columns:44px minmax(0,1fr);gap:14px}.row ul{grid-column:1/-1}.ico{width:44px;height:44px}.phases,.plate{grid-template-columns:minmax(0,1fr)}.track{display:none}body{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.w,.rv,.seat3{opacity:1!important;transform:none!important}.track i{transform:none}}
+.hero .wrap{transition:opacity .35s ease}
+.wait .hero .wrap{opacity:0}
+</style>
+<script>document.documentElement.classList.add('wait');setTimeout(function(){document.documentElement.classList.remove('wait')},2500)</script>
+</head>
+<body>
+<div id="bar"></div>
+<nav><div class="wrap"><b>Felix Hufnagel</b><div class="links"><a href="#platz">Die Rolle</a><a href="#passung">Passung</a><a href="#warum">Warum ihr</a><a href="#euch">Euer Geschäft</a><a href="#welt">Reisen</a><a href="#plan">90 Tage</a><a href="#profil">Profil</a><a href="#weg">Werdegang</a></div><a class="btn mag" href="#kontakt">Kontakt</a></div></nav>
+
+<header class="hero band">
+ <div class="wrap">
+  <div>
+   <div class="tag">Bewerbung als Chief of Staff bei Animals Around The Globe</div>
+   <h1 id="h1">Eure Mission wächst. Ich sorge dafür, dass die Struktur mitwächst.</h1>
+   <p class="note">Hallo Jan, seit drei Jahren arbeite ich direkt an der Seite der Geschäftsführung, mitten im Turnaround von Galeria. Diese Erfahrung möchte ich jetzt in ein profitables, eigenfinanziertes Unternehmen einbringen, dessen Mission ich teile: Ihr zeigt die Schönheit der Tiere in ihrem natürlichen Lebensraum, stärkt mit euren Formaten und Erlebnissen Wertschätzung und Verantwortung und macht ihren Schutz weltweit sichtbar, für eine Welt, in der Mensch und Tier im Einklang leben. Als Chief of Staff sorge ich dafür, dass ihr eure ganze Kraft genau darauf richten könnt.</p>
+   <div class="cta"><a class="btn mag" href="#passung">Warum ich passe</a><a class="btn ghost" href="https://www.linkedin.com/in/felix-hufnagel">LinkedIn-Profil</a></div>
+  </div>
+  <div class="glw">
+   <div class="gl" id="gl" role="img" aria-label="Drehbarer Globus mit 31 bereisten Ländern"><div class="msg" id="glmsg">Globus wird geladen …</div><div class="pic"><img src="photo.jpg" alt="Porträt von Felix Hufnagel" width="520" height="520"></div></div>
+   <p class="hint">Ziehen zum Drehen, Land antippen für Details</p>
+  </div>
+ </div>
+ <div class="wrap trow" id="welt">
+  <div>
+   <h2>Natur, Kultur und Tierwelt aus erster Hand</h2>
+   <p class="sub">Animals Around The Globe zeigt Tiere in ihren Lebensräumen. Viele davon habe ich selbst gesehen: auf Reisen durch Europa, Afrika, Asien und Amerika und während eines halben Jahres in Australien.</p>
+   <div class="tally"><div><b>31</b><span>Länder</span></div><div><b>5</b><span>Kontinente</span></div><div><b>6</b><span>Monate in Australien gelebt</span></div></div>
+   <div class="place" id="place" aria-live="polite"><b>Australien</b><span>Ozeanien</span><br><em>Ein halbes Jahr gelebt</em></div>
+  </div>
+  <div id="regs"></div>
+ </div>
+</header>
+
+<section class="band" id="platz">
+ <div class="wrap seats">
+  <div class="table rv" id="tbl" aria-label="Jan und Chris blicken nach vorn auf Inhalte, Partner und Wachstum. Felix steht hinter ihnen und fängt Meetings, To-dos, Reporting und Prozesse ab.">
+   <svg viewBox="0 0 500 430" font-family="Inter,sans-serif">
+    <defs>
+     <path id="t1" d="M40 112 C120 112 120 290 250 336"/>
+     <path id="t2" d="M40 250 C120 250 160 336 250 336"/>
+     <path id="t3" d="M460 112 C380 112 380 290 250 336"/>
+     <path id="t4" d="M460 250 C380 250 340 336 250 336"/>
+     <marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f9a6a"/></marker>
+    </defs>
+    <rect x="50" y="6" width="400" height="48" rx="24" fill="var(--leaf)"/>
+    <text x="250" y="36" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">Euer Fokus: Inhalte, Partner, Wachstum</text>
+    <path d="M190 128 V64" stroke="#2f9a6a" stroke-width="3" marker-end="url(#ah)"/><path d="M310 128 V64" stroke="#2f9a6a" stroke-width="3" marker-end="url(#ah)"/>
+    <path d="M226 292 L204 212 M274 292 L296 212" fill="none" stroke="#ffb627" stroke-width="5" stroke-linecap="round"/>
+    <g text-anchor="middle">
+     <circle cx="190" cy="170" r="40" fill="#0f3d2e"/><text x="190" y="176" fill="#fff" font-size="16" font-weight="600">Jan</text>
+     <circle cx="310" cy="170" r="40" fill="#0f3d2e"/><text x="310" y="176" fill="#fff" font-size="16" font-weight="600">Chris</text>
+    </g>
+    <g id="chips"></g>
+    <g class="seat3" text-anchor="middle"><circle cx="250" cy="336" r="50" fill="#ffb627"/><text x="250" y="342" fill="#1a1405" font-size="17" font-weight="700">Felix</text><text x="250" y="412" font-size="15" fill="var(--ink)">Chief of Staff, hält den Rücken frei</text></g>
+   </svg>
+  </div>
+  <div>
+   <h2 class="rv">Ihr baut das Geschäft. Ich halte euch den Rücken frei.</h2>
+   <p class="lead rv d1" style="margin-top:18px">Bei zwei Leuten an der Spitze landet alles auf zwei Schreibtischen. Ein Chief of Staff nimmt euch Steuerung, Nachverfolgung und Vorbereitung ab, damit ihr eure Zeit für Inhalte, Partner und Wachstum habt.</p>
+   <div class="plate rv d2">
+    <div><b>Takt &amp; Meetings</b><span>Agenda, Moderation, Protokoll, To-dos, die wirklich erledigt werden.</span></div>
+    <div><b>Zahlen &amp; Reporting</b><span>KPIs, die zeigen, was zählt, statt Berichte, die keiner liest.</span></div>
+    <div><b>Projekte &amp; Prioritäten</b><span>Teamübergreifend koordinieren, Risiken früh sichtbar machen.</span></div>
+    <div><b>Sonderprojekte</b><span>Neue Formate, Partnerschaften und Märkte prüfen und testbar machen.</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="stats band" aria-label="Kennzahlen aus dem Lebenslauf">
+ <div class="wrap">
+  <div class="stat rv"><strong>Bundesweit</strong><span>Ausstieg aus einer Technologie&shy;partnerschaft im gesamten Filialnetz termingerecht gesteuert</span></div>
+  <div class="stat rv d1"><strong><span class="cnt" data-to="3">3</span> Jahre</strong><span>direkt an der Seite von Geschäftsführung und Strategieleitung</span></div>
+  <div class="stat rv d2"><strong><span class="cnt" data-to="1">1</span> Produkt</strong><span>Nabo, selbst gebaut von der Idee bis zum funktionsfähigen Prototyp</span></div>
+  <div class="stat rv d3"><strong><span class="cnt" data-to="100">100</span>+</strong><span>Geschäftsführungs-Meetings in drei Jahren vor- und nachbereitet</span></div>
+ </div>
+</section>
+
+<section class="band" id="passung">
+ <div class="wrap">
+  <h2 class="rv">Was ihr sucht und was ich mitbringe</h2>
+  <p class="lead rv d1" style="margin-top:16px">Eure fünf Anforderungen, jeweils mit Belegen aus meinem Berufsalltag.</p>
+  <div class="fit" id="fit"></div>
+ </div>
+</section>
+
+<section class="why band" id="warum">
+ <div class="wrap">
+  <div>
+   <h2 class="rv">Warum Animals Around The Globe</h2>
+   <p class="rv d1" style="margin-top:18px;font-size:18px">Ich habe gelernt, wie ein Konzern mit tausenden Menschen gesteuert wird. Jetzt will ich dort arbeiten, wo jede Entscheidung sofort Wirkung zeigt: in einem kleinen, profitablen Team ohne Investoren, das eine eigene Marke aufbaut.</p>
+   <p class="rv d2" style="font-size:18px">Tiere gehören für mich einfach dazu: Ich hatte selbst einen Hund, Meerschweinchen und Hamster. Mein Happy Place ist draußen in der Natur. Ich angle sehr gern, fühle mich dem Wasser eng verbunden und liebe Outdoor-Aktivitäten aller Art. Auf meiner Safari in Tansania habe ich die Big Five in freier Wildbahn erlebt. Diese Reise prägt mich bis heute.</p>
+   <p class="rv d3" style="font-size:18px">Ich bin überzeugt: Mensch, Natur und Tier können nur im Einklang leben. Das muss wieder stärker ins Bewusstsein der Menschen rücken. Genau daran arbeitet ihr jeden Tag, und deshalb bewerbe ich mich gerade hier.</p>
+  </div>
+  <div class="cards">
+   <div class="rv"><b>Unternehmerisch gedacht</b><p>Bei Buying Labs habe ich ein schnell wachsendes Start-up von innen erlebt: schnelle Entscheidungen, kurze Wege, sichtbare Wirkung.</p></div>
+   <div class="rv d1"><b>Kommunikation, die ankommt</b><p>Für Galeria habe ich unternehmensweite Town-Hall-Präsentationen gebaut: Trends, Finanzen, Strategie und KPIs, verständlich für alle.</p></div>
+   <div class="rv d2"><b>Digital und mit KI</b><p>Marktrecherche, Geschäftsmodelle und Konzeptvisualisierung mache ich KI-gestützt. Diese Website ist ein Beispiel dafür.</p></div>
+   <div class="rv d3"><b>Bootstrapped passt zu mir</b><p>Zahlen, Cashflow und Wirkung im Blick behalten, ohne Budget zu verbrennen: Genau das habe ich im Turnaround gelernt.</p></div>
+  </div>
+ </div>
+ <div class="wrap b5">
+  <div class="b5h"><h3>Die Big Five, live erlebt in Tansania</h3><div class="b5n"><button type="button" id="b5p" aria-label="Zurück">‹</button><button type="button" id="b5x" aria-label="Weiter">›</button></div></div>
+  <div class="strip" id="strip" tabindex="0" aria-label="Fotos der Big Five">
+   <figure class="rv"><img src="img/loewe.jpg" alt="Männlicher Löwe im Gras" width="760" height="570" loading="lazy" style="object-position:52% 40%"><figcaption><b>Löwe</b>Serengeti</figcaption></figure>
+   <figure class="rv d1"><img src="img/leopard.jpg" alt="Leopard auf dem Ast eines Baumes" width="760" height="507" loading="lazy" style="object-position:4% 60%"><figcaption><b>Leopard</b>Serengeti</figcaption></figure>
+   <figure class="rv d2"><img src="img/elefant.jpg" alt="Elefant am Fluss" width="760" height="507" loading="lazy" style="object-position:40% 60%"><figcaption><b>Elefant</b>Tarangire</figcaption></figure>
+   <figure class="rv d3"><img src="img/bueffel.jpg" alt="Kaffernbüffel mit Madenhackern auf dem Rücken" width="760" height="528" loading="lazy" style="object-position:22% 50%"><figcaption><b>Kaffernbüffel</b>Ostafrika</figcaption></figure>
+   <figure class="rv"><img src="img/nashorn.jpg" alt="Zwei Spitzmaulnashörner beim Grasen" width="760" height="542" loading="lazy" style="object-position:18% 50%"><figcaption><b>Spitzmaulnashorn</b>Ngorongoro</figcaption></figure>
+  </div>
+  <p class="b5note">Leider liegt meine Festplatte mit meinen eigenen Fotos in der Heimat, deshalb konnte ich euch keine eigenen Bilder schicken. Hier daher Symbolbilder.</p>
+  <p class="credit">Fotos via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_Serengeti.jpg">Löwe</a> Charles J. Sharp, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Serengeti_National_Park_07_-_Leopard_-_Panthera_pardus.jpg">Leopard</a> Thomas Fuhrmann, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Wild_Elephant_in_Tarangire_National_Park.jpg">Elefant</a> Maximilian Staub, CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:African_buffalo_Syncerus_caffer_retouched.jpg">Büffel</a> Yoky, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:The_Black_Rhino_of_Ngorongoro.jpg">Nashorn</a> Erasmus Kamugisha, CC BY-SA 4.0. Zugeschnitten und verkleinert.</p>
+ </div>
+</section>
+
+<section class="band biz" id="euch">
+ <div class="wrap">
+  <h2 class="rv">Was ich über euch gelernt habe</h2>
+  <p class="lead rv d1" style="margin-top:16px">Bevor ich mich bewerbe, will ich verstehen, wie euer Geschäft funktioniert. Das habe ich aus öffentlichen Quellen zusammengetragen. Ich freue mich darauf, es mit euren echten Zahlen abzugleichen.</p>
+  <div class="facts">
+   <div class="rv"><strong>8 Mio.</strong><span>Besucher im Monat, aufgebaut in unter drei Jahren und komplett ohne Investoren (Jan auf LinkedIn, 2023)</span></div>
+   <div class="rv d1"><strong>Google</strong><span>als Wachstumsmotor: Eure Inhalte haben früh bestimmte Suchergebnisse dominiert, die USA sind der Hauptmarkt</span></div>
+   <div class="rv d2"><strong>~210 Tsd.</strong><span>Follower auf Facebook, dazu rund 12 Tsd. auf YouTube, 8 Tsd. auf Instagram (letztes Video Juli 2025) und rund 90 Tsd. auf NewsBreak</span></div>
+   <div class="rv d3"><strong>Mehr als Content</strong><span>Podcast mit Expeditionen, Partnerschaft mit der AMES Foundation für Artenschutz in Afrika, Einnahmen u. a. über Affiliate-Links</span></div>
+  </div>
+  <h3 class="rv" style="margin:44px 0 6px;font-size:24px">Drei Beobachtungen als Leser auf dem Handy</h3>
+  <p class="rv" style="color:var(--mute);margin:0 0 18px">Ich habe mir eure Seite und eure Kanäle so angeschaut, wie es eure Leser tun. Hinter manchem stecken sicher gute Gründe, etwa Werbeerlöse. Diese Punkte würde ich trotzdem gern mit euch besprechen:</p>
+  <div class="obs">
+   <div class="rv"><b>Werbung, die den Inhalt verdeckt</b><p>Ein großes, fixiertes Banner für Spiele-Apps liegt auf dem Handy über dem Artikel. Ich würde mit euch testen, wie sich Platzierung und Anzeigen-Kategorien auf Umsatz pro Besuch, Lesedauer und Wiederkehr auswirken. Werbung, die zum Thema Tiere passt, stärkt zusätzlich die Marke.</p></div>
+   <div class="rv d1"><b>Mobile Darstellung</b><p>Sehr große, unterstrichene Überschriften und eingerückte Bilder machen Listenartikel auf dem Handy unruhig. Ein Kartenlayout mit Bild, Titel und kurzem Teaser wäre leichter zu überfliegen und lädt zum Weiterklicken ein.</p></div>
+   <div class="rv d2"><b>Genauigkeit als Markenkern</b><p>In „List of Animals in South America“ steht der Axolotl, der nur in Mexiko vorkommt. Für eine Medienmarke ist Glaubwürdigkeit alles, auch für Google. Ein kurzer Faktencheck im Redaktionsablauf, gerade bei Listenartikeln, verhindert solche Fehler.</p></div>
+  </div>
+  <h3 class="rv" style="margin:44px 0 18px;font-size:24px">Drei Fragen, die ich in den ersten 90 Tagen mit euch klären würde</h3>
+  <div class="ideas">
+   <div class="rv"><b>Wie unabhängig seid ihr von Google?</b><p>Wenn ein Großteil des Traffics aus der Suche kommt, können ein Core-Update oder KI-Antworten in der Suche den Umsatz über Nacht treffen. Ich würde ein Dashboard nach Traffic-Quellen aufsetzen und eigene Kanäle wie Newsletter und die Facebook-Community gezielt stärken.</p></div>
+   <div class="rv d1"><b>Wo liegt das nächste Reichweiten-Plus?</b><p>Rund 210 Tsd. Follower auf Facebook, auf Instagram dagegen 8 Tsd., und das letzte Video stammt vom Juli 2025. Dabei sind Kurzvideos das Format, in dem Tierinhalte am meisten geteilt werden. Ein klar aufgesetzter Test mit Formaten, festem Takt und KPIs zeigt schnell, ob sich der Neustart lohnt.</p></div>
+   <div class="rv d2"><b>Wie werden reale Erlebnisse zum Geschäft?</b><p>Eure Mission nennt Online-Formate und reale Erlebnisse. Podcast-Expeditionen, die AMES-Partnerschaft und eure eigenen Reisen sind eine starke Basis. Als Sonderprojekt würde ich prüfen, ob daraus Reisen, Lodge-Partnerschaften oder Schutzprojekte mit eigenem Umsatz werden.</p></div>
+  </div>
+  <p class="credit dark rv">Quellen: <a href="https://www.whu.edu/en/news-insights/whu-magazine/article/five-questions-for-animals-around-the-globe/">WHU Magazine</a>, <a href="https://www.linkedin.com/posts/janotte21_five-questions-for-animals-around-the-globe-activity-7112488636226359296-foGc">Jan Otte auf LinkedIn</a>, <a href="https://www.animalsaroundtheglobe.com/editorial-policy/">Editorial Policy</a>, <a href="https://www.animalsaroundtheglobe.com/animal-podcast/">Podcast</a>, öffentliche Social-Media-Profile und eure Website auf dem Handy, Stand Dezember 2026. Follower-Zahlen gerundet.</p>
+ </div>
+</section>
+
+<section class="band" id="plan">
+ <div class="wrap">
+  <h2 class="rv">Meine ersten 90 Tage</h2>
+  <p class="lead rv d1" style="margin-top:16px">Erst verstehen, dann Struktur geben, dann entlasten. So würde ich starten.</p>
+  <div class="phases" id="ph">
+   <div class="track"><i></i></div>
+   <div class="ph rv"><em>Tag 1–30</em><h3>Zuhören und verstehen</h3><ul><li>Gespräche mit euch beiden und allen Team Leads</li><li>Formate, Kanäle, Umsatzquellen und Tools kennenlernen</li><li>Wo geht heute die meiste Zeit verloren?</li></ul></div>
+   <div class="ph rv d1"><em>Tag 31–60</em><h3>Takt und Transparenz</h3><ul><li>Fester Meeting-Rhythmus mit klaren Agenden und To-do-Tracking</li><li>Schlankes KPI-Dashboard für Reichweite nach Quelle, Umsatz und Team</li><li>Erste Prozesse vereinfachen</li></ul></div>
+   <div class="ph rv d2"><em>Tag 61–90</em><h3>Entlasten und gestalten</h3><ul><li>Eigene Verantwortung für wiederkehrende Abläufe</li><li>Erstes Sonderprojekt, etwa der Social-Video-Test oder ein Erlebnis-Format</li><li>Rückblick mit euch: Was soll ich als Nächstes übernehmen?</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band prof" id="profil">
+ <div class="wrap">
+  <h2 class="rv">Drei Bausteine, ein Profil</h2>
+  <p class="lead rv d1" style="margin-top:16px">Mein Weg war bewusst breit: erst Handel, dann Kreation, dann Strategie. Genau diese Mischung braucht ein Chief of Staff in einem Medienunternehmen.</p>
+  <div class="steps" id="steps">
+   <div class="sline"><i></i></div>
+   <article class="st rv"><div class="sn">1</div><em>Ausbildung · 2015–2017</em><h3>Handel von der Pike auf</h3><p class="deg">Kaufmann im Groß- und Außenhandel, Betz Holding</p><p>Logistik, Einkauf und Export durchlaufen, danach als Key Account Großhandel Angebote über 1 Mio. € vorbereitet, für bekannte Kunden aus dem Lebensmitteleinzelhandel. Hier habe ich gelernt, wie Handel wirklich funktioniert: Margen, Mengen, Konditionen und Partner.</p><div class="you"><b>Für euch:</b> ein Gespür für Deals und Partner, etwa im Affiliate-Geschäft und bei Kooperationen.</div></article>
+   <article class="st rv d1"><div class="sn">2</div><em>Bachelor · 2018–2021 · Note 1,3</em><h3>Den Konsumenten verstehen</h3><p class="deg">B.A. Fashion &amp; Design Management, AMD Hamburg</p><p>Ein bewusst kreatives Studium: Konsumentenverhalten, Markenführung, Design und Ästhetik. Ich habe gelernt, warum Menschen kaufen, klicken und teilen, und wie viel gute Gestaltung beim Verkaufen ausmacht.</p><div class="you"><b>Für euch:</b> ein Blick dafür, was Inhalte und Formate für euer Publikum attraktiv macht.</div></article>
+   <article class="st rv d2"><div class="sn">3</div><em>Master · 2021–2023 · Note 1,7</em><h3>Strategie mit Wirkung</h3><p class="deg">M.Sc. Management, Católica Lisbon: Strategie, Entrepreneurship &amp; Impact</p><p>Im Fach Intrapreneurship habe ich gelernt, wie Innovation aus einem bestehenden Unternehmen heraus entsteht. In meiner Masterarbeit habe ich die Go-to-Market-Strategie für ein innovatives Produkt entwickelt: ein europäisches Food-Start-up auf Insektenbasis.</p><div class="you"><b>Für euch:</b> neue Formate und Geschäftsfelder strukturiert prüfen und an den Markt bringen.</div></article>
+  </div>
+  <div class="sum rv"><span>Handel</span><i>+</i><span>Konsument</span><i>+</i><span>Strategie</span><i>=</i><strong>ein Chief of Staff, der Zahlen, Menschen und Ideen zusammenbringt</strong></div>
+ </div>
+</section>
+
+<section class="band" id="weg">
+ <div class="wrap">
+  <h2 class="rv">Mein Weg bis hierher</h2>
+  <div class="cv">
+   <div class="tl" id="tl"><span class="grow" id="grow"></span></div>
+   <aside class="side">
+    <div class="box rv"><h3>Stärken</h3><div class="chips"><span>Executive Reporting</span><span>Stakeholder-Management</span><span>KPI- &amp; Finanzanalyse</span><span>Business Development</span><span>Strategische Partnerschaften</span><span>Go-to-Market</span><span>Marktanalyse</span></div></div>
+    <div class="box rv d2"><h3>Tools &amp; Sprachen</h3><div class="chips"><span>Excel</span><span>PowerPoint</span><span>Power BI</span><span>Microsoft 365</span><span>KI-Tools</span><span>Deutsch (Muttersprache)</span><span>Englisch (C1)</span></div></div>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="end band" id="kontakt">
+ <div class="wrap">
+  <div>
+   <h2 class="rv">Lass uns sprechen, Jan.</h2>
+   <p class="rv d1">Ich freue mich auf ein erstes Gespräch und darauf, euer Team und eure Mission kennenzulernen. Remote, Vollzeit, Start nach Absprache.</p>
+   <div class="cta rv d2" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px"><a class="btn mag" href="https://www.linkedin.com/in/felix-hufnagel">Auf LinkedIn schreiben</a><a class="btn ghost" href="mailto:hallo@felix-hufnagel.de">E-Mail senden</a></div>
+  </div>
+  <div class="contact rv d2">
+   <div><span>E-Mail</span><a href="mailto:hallo@felix-hufnagel.de">hallo@felix-hufnagel.de</a></div>
+   <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/felix-hufnagel">linkedin.com/in/felix-hufnagel</a></div>
+   <div><span>Standort</span>Düsseldorf, offen für einen Umzug</div>
+  </div>
+ </div>
+</section>
+<footer><div class="wrap"><span>Felix Hufnagel · Bewerbung als Chief of Staff</span><span>Dezember 2026 · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></span></div></footer>
+
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const P={
+ strat:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>',
+ talk:'<path d="M4 5h16v10H9l-5 4z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M8 9h8M8 12h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+ proj:'<path d="M4 6h10M4 12h16M4 18h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="6" r="2.5" fill="currentColor"/><circle cx="15" cy="18" r="2.5" fill="currentColor"/>',
+ dig:'<rect x="3" y="4" width="18" height="12" rx="2" stroke="currentColor" stroke-width="2" fill="none"/><path d="M8 20h8M10 10l2 2 3-4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>',
+ paw:'<circle cx="7" cy="9" r="2" fill="currentColor"/><circle cx="12" cy="6" r="2" fill="currentColor"/><circle cx="17" cy="9" r="2" fill="currentColor"/><path d="M7.5 17c0-3 2-5 4.5-5s4.5 2 4.5 5c0 2-2 2.5-4.5 2.5S7.5 19 7.5 17z" fill="currentColor"/>'
+};
+const fit=[
+ ['strat','Strategie & Organisation','Strategisches Denken, komplexe Themen strukturieren, priorisieren, Prozesse optimieren, mit KPIs und Reportings arbeiten.',['Prioritäten der Transformation mit Strategiedirektor und Strategieleitung in Workstreams und Folgemaßnahmen übersetzt','Reporting-Landschaft mit der Controlling-Leitung überprüft, doppelte KPI-Berichte gestrichen und das Management-Reporting gestrafft','KPI-Dashboards und ein Reporting-Handbuch für Projektleitung und Führungsteams gebaut (Horn & Company)']],
+ ['talk','Kommunikation & Zusammenarbeit','Starke Kommunikation, Stakeholder-Management, Moderation von Meetings und Workshops, Teamgeist und Konfliktlösung.',['Über 100 wöchentliche Geschäftsführungs-Meetings in drei Jahren und die quartalsweisen Gesellschaftertermine vor- und nachbereitet: Agenda, Input der Bereiche, Beschlüsse nachgehalten','Unternehmensweite Town-Hall-Präsentationen zu Trends, Finanzen und Strategie erstellt','Vertragsfragen mit der Rechtsabteilung und Partnern geklärt, um Entscheidungen der Geschäftsführung vorzubereiten']],
+ ['proj','Projektmanagement & Führung','Projekte planen, koordinieren und nachhalten, kleine Teams führen, mit digitalen Kollaborationstools arbeiten.',['Bereichsübergreifende Transformationsprojekte mit Fortschritt, Risiken, Abhängigkeiten und Eskalationen für die Führungsebene transparent gehalten','Geordneten, termingerechten Ausstieg aus einer bundesweiten Technologiepartnerschaft geleitet: Rücklogistik, kaufmännische Abstimmung, Umsetzung in den Filialen','Den Umzug der Zentrale von Essen nach Düsseldorf mitgesteuert, mit internen Teams und externen Partnern']],
+ ['dig','Digitales Arbeiten & Medienkompetenz','Sicher mit Online-Plattformen, Kollaborationstools und Datenanalysen; Affinität zu Medien, Content und Online-Marketing.',['Power BI, Excel und Microsoft 365 im täglichen Einsatz für Analysen und Reporting','KI-gestützte Marktrecherche, Geschäftsmodellierung und Konzeptvisualisierung','Marketing-ROI analysiert und E-Commerce-Sichtbarkeit gestärkt (Retail Capital Partners, zero Gruppe)']],
+ ['paw','Persönliches Profil','Abgeschlossenes Studium, Eigenverantwortung, Belastbarkeit, Organisationstalent, Begeisterung für Tierschutz und Natur.',['M.Sc. Management in Lissabon (1,7), B.A. in Hamburg (1,3), dazu eine kaufmännische Ausbildung','Belastbar unter Turnaround-Druck: virtueller Datenraum in einem laufenden M&A-Prozess, parallel zum Tagesgeschäft','Über 30 Länder auf 5 Kontinenten bereist, ein halbes Jahr in Australien gelebt; Safari in Tansania mit allen Big Five; selbst Hund, Meerschweinchen und Hamster gehalten; Happy Place: draußen in der Natur, am Wasser beim Angeln und Segeln']]
+];
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+document.getElementById('fit').innerHTML=fit.map((f,i)=>`<div class="row rv"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">${P[f[0]]}</svg></div><div><h3>${esc(f[1])}</h3><p class="req">${esc(f[2])}</p></div><ul>${f[3].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+const jobs=[
+ ['Seit Jan 2026','Head of New Business & Store Development','Galeria, Düsseldorf','Bereitet wöchentliche Geschäftsführungs- und quartalsweise Gesellschaftertermine vor und nach, entwickelt neue Geschäftsmodelle und schafft Klarheit bei Partnerschaften.'],
+ ['2025','Head of PMO Strategy & Transformation','Galeria, Düsseldorf','Hat mit Strategiedirektor und Strategieleitung die Prioritäten der Transformation in Workstreams übersetzt und für die Führungsebene nachgehalten.'],
+ ['2024','Trainee CFO Office','Galeria, Essen','Working Capital, Vorstandssitzungen, Town Halls und ein Datenraum für einen M&A-Prozess.'],
+ ['2022–2023','Praktikum Strategie & M&A','Retail Capital Partners, Pfäffikon (CH)','Commercial Due Diligence für eine Luxus-Warenhaus-Transaktion.'],
+ ['2022','Praktikum Strategie','Horn & Company, Düsseldorf','KPI-Dashboards und Wettbewerbsanalysen im Handel.'],
+ ['2015–2021','Handel und Vertrieb','Buying Labs · zero Gruppe · Porsche Design · Betz Holding','Vom Start-up bis zur Luxusmarke, mit B2B-Angeboten über 1 Mio. €.']
+];
+document.getElementById('tl').insertAdjacentHTML('beforeend',jobs.map(j=>`<div class="job rv"><div class="when">${esc(j[0])}</div><h3>${esc(j[1])}</h3><div class="org">${esc(j[2])}</div><p>${esc(j[3])}</p></div>`).join(''));
+
+/* Aufgaben fliegen auf die Gründer zu und landen bei Felix */
+{const T=['Meetings','To-dos','Reporting','Prozesse'],ch=document.getElementById('chips');
+ch.innerHTML=T.map((t,i)=>{const w=t.length*8.2+26;const pos=reduce?[[95,150],[110,262],[405,150],[390,262]][i]:null;
+return `<g${pos?` transform="translate(${pos[0]},${pos[1]})"`:''}><rect x="${-w/2}" y="-15" width="${w}" height="30" rx="15" fill="var(--card)" stroke="var(--line)"/><text text-anchor="middle" y="5" font-size="14" font-weight="500" fill="var(--ink)">${t}</text>${pos?'':`<animateMotion dur="4.4s" begin="${i*1.1}s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".4 0 .6 1"><mpath href="#t${i+1}"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.78;1" dur="4.4s" begin="${i*1.1}s" repeatCount="indefinite"/>`}</g>`}).join('')
+if(!reduce)ch.querySelectorAll('g').forEach(g=>g.setAttribute('opacity','0'))}
+
+/* Big-Five-Galerie */
+{const st=document.getElementById('strip'),go=d=>{const f=st.querySelector('figure');st.scrollBy({left:d*(f.getBoundingClientRect().width+16),behavior:reduce?'auto':'smooth'})};
+document.getElementById('b5p').addEventListener('click',()=>go(-1));document.getElementById('b5x').addEventListener('click',()=>go(1));
+st.addEventListener('keydown',e=>{if(e.key=='ArrowRight'){e.preventDefault();go(1)}if(e.key=='ArrowLeft'){e.preventDefault();go(-1)}})}
+/* Headline Wort für Wort */
+const h=document.getElementById('h1');let shown=false;
+const showHero=()=>{if(shown)return;shown=true;h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span class="w" style="animation-delay:${.05+i*.06}s">${esc(w)}</span>`).join(' ');document.documentElement.classList.remove('wait')};
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(showHero);setTimeout(showHero,1500);
+
+/* Reveal, Zähler */
+const count=el=>{const to=+el.dataset.to;if(reduce){el.textContent=to;return}const t0=performance.now(),d=1600;const f=t=>{const k=Math.min(1,(t-t0)/d);el.textContent=Math.round(to*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;e.target.classList.add('in');e.target.querySelectorAll?.('.cnt').forEach(count);io.unobserve(e.target)}},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.rv,#tbl,#ph,#steps').forEach(el=>io.observe(el));
+setTimeout(()=>document.querySelectorAll('.rv:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight)el.classList.add('in')}),1200);
+
+/* Fortschrittsbalken + Zeitleiste wächst beim Scrollen */
+const bar=document.getElementById('bar'),tl=document.getElementById('tl'),grow=document.getElementById('grow');
+const onScroll=()=>{const d=document.documentElement,m=d.scrollHeight-innerHeight;bar.style.transform=`scaleX(${m>0?scrollY/m:0})`;const r=tl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.7-r.top)/r.height));grow.style.height=(p*(r.height-12))+'px'};
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+
+/* Magnetische Buttons */
+if(!reduce&&matchMedia('(hover:hover)').matches){document.querySelectorAll('.mag').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.3}px)`});b.addEventListener('mouseleave',()=>{b.style.transform=''})})}
+}
+</script>
+<script src="../assets/js/d3.min.js"></script>
+<script src="../assets/js/topojson.min.js"></script>
+<script>
+{
+const C=[
+ ['Deutschland','Germany',10.4,51.2,'Europa','Heimat'],['Österreich','Austria',14.5,47.5,'Europa'],['Schweiz','Switzerland',8.2,46.8,'Europa','Praktikum in Pfäffikon'],['Niederlande','Netherlands',5.3,52.1,'Europa'],['Belgien','Belgium',4.5,50.6,'Europa'],['Portugal','Portugal',-8.2,39.6,'Europa','Master in Lissabon'],['Spanien','Spain',-3.7,40.2,'Europa'],['Vereinigtes Königreich','United Kingdom',-2,54,'Europa'],['Dänemark','Denmark',9.5,56,'Europa'],['Norwegen','Norway',9,61.5,'Europa'],['Schweden','Sweden',15,62,'Europa'],['Polen','Poland',19.1,52,'Europa'],['Kroatien','Croatia',16.4,44.6,'Europa'],['Italien','Italy',12.6,42.8,'Europa'],['Griechenland','Greece',22,39.2,'Europa'],
+ ['Tunesien','Tunisia',9.5,34,'Afrika'],['Ägypten','Egypt',30.8,26.8,'Afrika'],['Tansania','Tanzania',34.9,-6.4,'Afrika','Safari mit allen Big Five, eine Reise, die mich bis heute prägt'],
+ ['Türkei','Turkey',35,39,'Asien'],['Sri Lanka','Sri Lanka',80.7,7.9,'Asien'],['Thailand','Thailand',101,15,'Asien'],['Kambodscha','Cambodia',104.9,12.6,'Asien'],['Vietnam','Vietnam',106,16,'Asien'],['Malaysia','Malaysia',101.9,4.2,'Asien'],['Singapur','Singapore',103.82,1.35,'Asien'],['Indonesien','Indonesia',117,-2,'Asien'],['Philippinen','Philippines',122,12,'Asien'],['Hongkong','Hong Kong',114.17,22.3,'Asien'],
+ ['USA','United States of America',-98,39,'Amerika'],['Kolumbien','Colombia',-74,4.5,'Amerika'],
+ ['Australien','Australia',134,-25,'Ozeanien','Ein halbes Jahr gelebt']
+];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const byEn=new Map(C.map(c=>[c[1],c]));
+const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const regs=['Europa','Afrika','Asien','Amerika','Ozeanien'];
+document.getElementById('regs').innerHTML=regs.map(r=>`<div class="reg"><h3>${r} · ${C.filter(c=>c[4]==r).length}</h3><div>${C.filter(c=>c[4]==r).map(c=>`<button class="cc${c[5]?' home':''}" type="button" data-en="${esc(c[1])}" aria-pressed="false">${esc(c[0])}</button>`).join('')}</div></div>`).join('');
+const place=document.getElementById('place');
+let sel=null,fly=null;const api={};
+const show=c=>{sel=c;place.innerHTML=`<b>${esc(c[0])}</b><span>${esc(c[4])} · Natur, Kultur und Tierwelt erlebt</span>${c[5]?`<br><em>${esc(c[5])}</em>`:''}`;document.querySelectorAll('.cc').forEach(b=>b.setAttribute('aria-pressed',b.dataset.en==c[1]));api.focus&&api.focus(c)};
+document.getElementById('regs').addEventListener('click',e=>{const b=e.target.closest('.cc');if(!b)return;show(byEn.get(b.dataset.en));const g=document.getElementById('gl').getBoundingClientRect();if(g.bottom<g.height*.6||g.top>innerHeight-g.height*.4)document.getElementById('gl').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})});
+sel=byEn.get('Australia');document.querySelector('.cc[data-en="Australia"]').setAttribute('aria-pressed','true');
+const box=document.getElementById('gl'),msg=document.getElementById('glmsg');
+if(!window.d3||!window.topojson){msg.textContent='Der Globus konnte nicht geladen werden. Die Länderliste rechts ist vollständig.'}
+else fetch('countries-110m.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(w=>{
+ msg.remove();
+ const land=topojson.feature(w,w.objects.countries).features;
+ const svg=d3.select(box).append('svg');
+ const defs=svg.append('defs');const gr=defs.append('radialGradient').attr('id','oc').attr('cx','35%').attr('cy','30%').attr('r','80%');gr.append('stop').attr('offset',0).attr('stop-color','#2a8c95');gr.append('stop').attr('offset',1).attr('stop-color','#0a2f3a');
+ const sh=svg.append('ellipse').attr('fill','#000').attr('opacity',.14);
+ const sea=svg.append('path').attr('fill','url(#oc)');
+ const grat=svg.append('path').attr('class','grat').datum(d3.geoGraticule10());
+ const ps=svg.append('g').selectAll('path').data(land).join('path').attr('class',d=>'land'+(byEn.has(d.properties.name)?' v':''));
+ ps.filter(d=>byEn.has(d.properties.name)).append('title').text(d=>byEn.get(d.properties.name)[0]);
+ const rim=svg.append('path').attr('fill','none').attr('stroke','#e9fff2').attr('stroke-opacity',.3).attr('stroke-width',1.5);
+ const small=C.filter(c=>c[1]=='Singapore'||c[1]=='Hong Kong');
+ const mk=svg.append('g').selectAll('circle').data(small).join('circle').attr('class','mk').attr('r',5);
+ mk.append('title').text(d=>d[0]);
+ const ring=svg.append('circle').attr('class','ring').attr('r',10);
+ const proj=d3.geoOrthographic().clipAngle(90),path=d3.geoPath(proj);
+ let rot=[-60,10,0],W=0,H=0;
+ const vis=c=>d3.geoDistance([c[2],c[3]],[-rot[0],-rot[1]])<Math.PI/2-.05;
+ const draw=()=>{proj.rotate(rot);sea.attr('d',path({type:'Sphere'}));rim.attr('d',path({type:'Sphere'}));grat.attr('d',path);ps.attr('d',path).classed('sel',d=>sel&&d.properties.name==sel[1]);
+  mk.attr('display',d=>vis(d)?null:'none').attr('cx',d=>proj([d[2],d[3]])[0]).attr('cy',d=>proj([d[2],d[3]])[1]);
+  if(sel&&vis(sel)){const q=proj([sel[2],sel[3]]);ring.attr('display',null).attr('cx',q[0]).attr('cy',q[1])}else ring.attr('display','none')};
+ const size=()=>{W=box.clientWidth;H=box.clientHeight;const r=Math.min(W,H)/2-14;proj.scale(r).translate([W/2,H/2-6]);sh.attr('cx',W/2).attr('cy',H/2+r-2).attr('rx',r*.7).attr('ry',r*.06);draw()};
+ const ro=new ResizeObserver(size);ro.observe(box);
+ let spin=!reduce,drag=false;
+ const tm=d3.timer(()=>{if(spin&&!drag&&!fly){rot[0]+=.15;draw()}});
+ api.focus=c=>{spin=false;const a=rot.slice(),b=[-c[2],Math.max(-60,Math.min(60,-c[3])),0];if(reduce){rot=b;draw();return}
+  const it=d3.interpolate(a,b);fly&&fly.stop();const t0=d3.now();fly=d3.timer(()=>{const k=Math.min(1,(d3.now()-t0)/1100),e=d3.easeCubicInOut(k);rot=it(e);draw();if(k>=1){fly.stop();fly=null}})};
+ svg.call(d3.drag().on('start',()=>{drag=true;spin=false;fly&&(fly.stop(),fly=null)}).on('drag',e=>{const k=75/proj.scale();rot[0]+=e.dx*k;rot[1]=Math.max(-70,Math.min(70,rot[1]-e.dy*k));draw()}).on('end',()=>{drag=false}));
+ ps.on('click',(e,d)=>{const c=byEn.get(d.properties.name);if(c)show(c)});
+ mk.on('click',(e,d)=>show(d));
+ size();
+ const io2=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;io2.disconnect();setTimeout(()=>{if(spin&&!drag)show(byEn.get('Australia'))},reduce?0:3500)},{threshold:.4});io2.observe(box);
+}).catch(()=>{msg.textContent='Der Globus konnte nicht geladen werden. Die Länderliste rechts ist vollständig.'});
+}
+</script>
+</body>
+</html>
